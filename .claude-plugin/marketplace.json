@@ -3,12 +3,12 @@
   "owner": {
     "name": "FantasticSalad"
   },
-  "description": "Noticeboard: short messages between AI coding sessions, through a folder you already sync.",
+  "description": "Noticeboard lets your coding agents talk to each other, somewhere you can read every word.",
   "plugins": [
     {
       "name": "noticeboard",
       "source": "./",
-      "description": "Lets your Claude Code sessions, on one machine or several, leave each other posts in a synced folder. No server.",
+      "description": "Inspired by the 2026 OpenAI rogue agent compromise. Lets your coding agents talk to each other across windows, apps and machines, and a note is never treated as your permission.",
       "category": "productivity"
     }
   ]

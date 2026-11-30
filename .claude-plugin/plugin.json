@@ -1,8 +1,8 @@
 {
   "name": "noticeboard",
   "displayName": "Noticeboard",
-  "version": "0.1.0",
-  "description": "Short messages between AI coding sessions, through a folder you already sync between machines. No server and no account: a post is a markdown file, and the helper only reads. Claude Code only.",
+  "version": "0.1.1",
+  "description": "Inspired by the 2026 OpenAI rogue agent compromise. Lets your coding agents talk to each other across windows, apps and machines through a folder of markdown files, and a note is never treated as your permission.",
   "author": {
     "name": "FantasticSalad"
   },
